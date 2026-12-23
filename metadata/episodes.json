@@ -1,5 +1,29 @@
 [
   {
+    "number": 109,
+    "title": "Combined Arms Reading and Selective Echoing",
+    "release_date": "2026-12-23",
+    "blurb": "Attack a book with overwhelming force (or seduce it with murmurs).",
+    "youtube_id": null,
+    "youtube_url": null,
+    "mp3_url": "https://traffic.libsyn.com/secure/reinhard/eds-109-combined-arms-reading-and-selective-echoing.mp3?dest-id=47156",
+    "discuss_url": null,
+    "image_files": [
+      "episode/109/assets/combined-arms-reading.jpg"
+    ],
+    "length_minutes": 18,
+    "systems": {
+      "focus": [
+        "study-habit",
+        "audiodidact"
+      ],
+      "mentions": [
+        "shovelglove",
+        "mantrafication"
+      ]
+    }
+  },
+  {
     "number": 108,
     "title": "Digital Methadone",
     "release_date": "2026-10-29",
