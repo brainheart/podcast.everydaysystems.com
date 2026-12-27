@@ -246,6 +246,17 @@
       margin-top: 10px;
     }
 
+    #topic {
+      border: 1px solid #c6c6c6;
+      background: white;
+      color: var(--ink);
+      border-radius: 6px;
+      font: inherit;
+      font-size: 12px;
+      padding: 5px 8px;
+      max-width: 100%;
+    }
+
     .row-label {
       margin-right: 2px;
       color: var(--faint);
@@ -679,7 +690,7 @@
       <label class="search-field">
         <span class="visually-hidden" hidden>Search episodes</span>
         <svg class="search-icon" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="6.8" cy="6.8" r="4.6"/><path d="M10.4 10.4 14 14"/></svg>
-        <input type="search" id="episode-search" placeholder="Search title, description, date, or episode number" autocomplete="off" aria-label="Search episodes" />
+        <input type="search" id="episode-search" placeholder="Search episodes, topics, dates or numbers…" autocomplete="off" aria-label="Search episodes and topics" />
         <button type="button" class="search-clear" id="search-clear" aria-label="Clear search" hidden>×</button>
       </label>
 
@@ -696,6 +707,7 @@
     <div class="family-row" id="family-row" aria-label="Filter by system family">
       <span class="row-label">Family</span>
       <span id="family-pills"></span>
+      <select id="topic" aria-label="Filter episodes by topic" hidden><option value="">All topics</option></select>
     </div>
 
     <div class="system-panel" id="system-panel" hidden>
@@ -704,7 +716,7 @@
         <span class="match-note" id="popover-count"></span>
       </div>
       <p class="popover-help">Pick individual systems, or press a family name to include any system in that family. Every filter narrows the list. In the table, a filled tag means the system is a main subject of the episode; a tinted tag means it is meaningfully mentioned.</p>
-      <input type="search" class="system-find" id="system-find" placeholder="Find a system…" autocomplete="off" aria-label="Find a system" />
+      <input type="search" class="system-find" id="system-find" placeholder="Find a system by name or topic…" autocomplete="off" aria-label="Find a system by name or topic" />
       <div id="system-groups"></div>
     </div>
 
@@ -750,6 +762,7 @@
 
     const state = {
       query: '',
+      topic: '',
       selectedSystems: [],
       selectedFamilies: [],
       scope: 'any',
@@ -764,6 +777,7 @@
 
     const tbody = document.getElementById('episodes-tbody');
     const searchInput = document.getElementById('episode-search');
+    const topicSelect = document.getElementById('topic');
     const searchClear = document.getElementById('search-clear');
     const picker = document.getElementById('system-picker');
     const panel = document.getElementById('system-panel');
@@ -811,16 +825,22 @@
       return new Set(episodeSystems(episode, scope).map((id) => systemsById.get(id)?.group).filter(Boolean));
     }
 
+    function topicTerms(topics) {
+      return topics.flatMap(topic => [topic.label, ...topic.keywords]);
+    }
+
     function matchesQuery(episode, query) {
+      if (state.topic && !episode.topics.some(t => t.label.toLowerCase() === state.topic)) return false;
       if (!query) return true;
-      const searchable = [episode.number, episode.release_date, episode.title, episode.blurb]
+      const searchable = [episode.number, episode.release_date, episode.title, episode.blurb,
+        ...(episode.keywords || []), ...topicTerms(episode.topics)]
         .join(' ')
         .toLocaleLowerCase();
       return searchable.includes(query);
     }
 
     function filteredEpisodes() {
-      const query = state.query.toLocaleLowerCase();
+      const query = state.query.trim().toLocaleLowerCase();
       return episodes.filter((episode) => {
         if (!matchesQuery(episode, query)) return false;
         const availableSystems = new Set(episodeSystems(episode));
@@ -933,7 +953,7 @@
             </div>
             <div class="system-options">
               ${systems.map((system) => `
-                <button type="button" class="system-option" data-system-id="${escapeHtml(system.id)}" data-name="${escapeHtml(system.name.toLocaleLowerCase())}" aria-pressed="${state.selectedSystems.includes(system.id)}">${escapeHtml(system.name)} <span class="count">${systemCounts.get(system.id) || 0}</span></button>
+                <button type="button" class="system-option" data-system-id="${escapeHtml(system.id)}" data-name="${escapeHtml(system.searchText)}" aria-pressed="${state.selectedSystems.includes(system.id)}">${escapeHtml(system.name)} <span class="count">${systemCounts.get(system.id) || 0}</span></button>
               `).join('')}
             </div>
           </section>
@@ -1005,7 +1025,7 @@
       filterCount.textContent = selectedTotal;
       filterCount.classList.toggle('is-visible', selectedTotal > 0);
       searchClear.hidden = !state.query;
-      clearButton.disabled = !(state.query || selectedTotal || state.scope === 'focus');
+      clearButton.disabled = !(state.query || state.topic || selectedTotal || state.scope === 'focus');
     }
 
     function render() {
@@ -1037,6 +1057,7 @@
 
     function clearAll() {
       state.query = '';
+      state.topic = topicSelect.value = '';
       state.selectedSystems = [];
       state.selectedFamilies = [];
       state.scope = 'any';
@@ -1058,6 +1079,7 @@
     function syncUrl() {
       const params = new URLSearchParams();
       if (state.query) params.set('q', state.query);
+      if (state.topic) params.set('topic', state.topic);
       if (state.selectedFamilies.length) params.set('families', state.selectedFamilies.join(','));
       if (state.selectedSystems.length) params.set('systems', state.selectedSystems.join(','));
       if (state.scope === 'focus') params.set('scope', 'focus');
@@ -1070,6 +1092,8 @@
     function hydrateFromUrl() {
       const params = new URLSearchParams(location.search);
       state.query = (params.get('q') || '').slice(0, 200);
+      topicSelect.value = (params.get('topic') || '').toLowerCase();
+      state.topic = topicSelect.value;
       state.selectedSystems = (params.get('systems') || '')
         .split(',')
         .filter((id, index, ids) => systemsById.has(id) && ids.indexOf(id) === index);
@@ -1097,6 +1121,13 @@
         syncUrl();
         renderTable();
       });
+    });
+
+    topicSelect.addEventListener('change', () => {
+      state.topic = topicSelect.value;
+      syncUrl();
+      renderActiveFilters();
+      renderTable();
     });
 
     searchInput.addEventListener('input', () => {
@@ -1171,6 +1202,16 @@
     loadData().then((data) => {
       episodes = [...data.episodes].sort((a, b) => Number(b.number) - Number(a.number));
       catalog = data.systems;
+      const topics = catalog.topics || [];
+      for (const topic of topics) topicSelect.add(new Option(topic.label, topic.label.toLowerCase()));
+      topicSelect.hidden = !topics.length;
+      for (const episode of episodes) {
+        episode.topics = topics.filter(topic => topic.episodes.includes(episode.number));
+      }
+      for (const system of catalog.systems) {
+        const tags = topics.filter(topic => topic.systems.includes(system.id));
+        system.searchText = [system.name, ...(system.keywords || []), ...topicTerms(tags)].join(' ').toLocaleLowerCase();
+      }
       systemsById = new Map(catalog.systems.map((system) => [system.id, system]));
       groupsById = new Map(catalog.groups.map((group) => [group.id, group]));
       hydrateFromUrl();

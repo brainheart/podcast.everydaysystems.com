@@ -928,6 +928,7 @@
   {
     "number": 74,
     "title": "Tidiness for Demihumans",
+    "keywords": ["Tidiness for Deminhumans", "Marie Kondo"],
     "release_date": "2023-04-29",
     "blurb": "Four catchphrases for tidier habits.",
     "youtube_id": "OjjPDIUSb-g",
@@ -940,9 +941,10 @@
     "length_minutes": 11,
     "systems": {
       "focus": [
-        "demihuman"
+        "tidiness-for-demihumans"
       ],
       "mentions": [
+        "demihuman",
         "no-s-diet",
         "vc-cat"
       ]
@@ -1631,8 +1633,9 @@
   {
     "number": 47,
     "title": "The Heroics of Tidiness",
+    "keywords": ["Marie Kondo", "KonMari", "The Life-Changing Magic of Tidying Up", "book review", "spark joy"],
     "release_date": "2015-12-29",
-    "blurb": "Habit is powerful. But is it <em>always</em> the answer? Is there room for one-time, decisive actions in the realm of self-improvement? I think there is -- but perhaps not quite where you expect it.",
+    "blurb": "Habit is powerful. But is it always the answer? Is there room for one-time, decisive actions in the realm of self-improvement? I think there is -- but perhaps not quite where you expect it.",
     "youtube_id": "Ha1ZXNcAlKQ",
     "youtube_url": "https://www.youtube.com/watch?v=Ha1ZXNcAlKQ",
     "mp3_url": null,

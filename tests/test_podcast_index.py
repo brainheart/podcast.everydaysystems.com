@@ -163,6 +163,20 @@ class MetadataTests(unittest.TestCase):
             self.assertEqual(len(focus), len(set(focus)), episode["number"])
             self.assertEqual(len(mentions), len(set(mentions)), episode["number"])
 
+    def test_topics_cover_systems_and_reference_existing_entries(self):
+        topics = self.catalog["topics"]
+        labels = [t["label"].lower() for t in topics]
+        self.assertEqual(len(set(labels)), len(labels))
+        self.assertEqual({s["id"] for s in self.catalog["systems"]},
+                         {key for t in topics for key in t["systems"]})
+        numbers = {ep["number"] for ep in self.episodes}
+        for topic in topics:
+            self.assertTrue(set(topic["episodes"]) <= numbers, topic["label"])
+            self.assertTrue(all(isinstance(k, str) and k for k in topic["keywords"]))
+        tidy = next(t for t in topics if t["label"] == "Tidiness")
+        self.assertTrue({47, 74, 98} <= set(tidy["episodes"]))
+        self.assertTrue({"tidiness-for-demihumans", "practical-panpsychism"} <= set(tidy["systems"]))
+
     def test_family_colors_are_unique_and_groups_are_valid(self):
         group_ids = {group["id"] for group in self.catalog["groups"]}
         colors = [group["color"] for group in self.catalog["groups"]]

@@ -66,6 +66,7 @@
     { "id": "my-friend-chatgpt", "name": "My Friend, ChatGPT", "group": "soul" },
     { "id": "proactive-procrastination", "name": "Proactive Procrastination", "group": "soul" },
     { "id": "demihuman", "name": "Demihuman", "group": "soul" },
+    { "id": "tidiness-for-demihumans", "name": "Tidiness for Demihumans", "group": "soul", "keywords": ["Tidiness for Deminhumans"] },
     { "id": "practical-panpsychism", "name": "Practical Panpsychism", "group": "soul" },
 
     { "id": "habit-traffic-light", "name": "Habit Traffic Light", "group": "meta" },
@@ -86,5 +87,127 @@
     { "id": "monthly-resolution", "name": "Monthly Resolution", "group": "meta" },
     { "id": "scribal-filter", "name": "Scribal Filter", "group": "meta" },
     { "id": "spaghetti-western-allocation", "name": "Spaghetti Western Asset Allocation", "group": "meta" }
+  ],
+  "topics": [
+    {
+      "label": "Alcohol",
+      "keywords": ["drinking", "drinks", "booze"],
+      "systems": ["glass-ceiling"],
+      "episodes": [8, 67, 87, 101]
+    },
+    {
+      "label": "Annual reviews",
+      "keywords": ["state of the systems", "year in review"],
+      "systems": [],
+      "episodes": [33, 49, 50, 54, 62, 63, 64, 72, 81, 91, 101]
+    },
+    {
+      "label": "Anxiety & stress",
+      "keywords": ["worry", "mindfulness", "CBT", "calming down"],
+      "systems": ["mindful-bagful", "spider-hunter"],
+      "episodes": [65, 78, 80]
+    },
+    {
+      "label": "Attention & screen time",
+      "keywords": ["distraction", "digital habits", "internet", "screens"],
+      "systems": ["weekend-luddite", "digital-methadone", "proactive-procrastination", "right-relationship-robots", "g-ray-vision"],
+      "episodes": [7, 66, 89, 93, 94, 108]
+    },
+    {
+      "label": "Diet",
+      "keywords": ["eating", "food", "nutrition", "weight loss", "snacking"],
+      "systems": ["no-s-diet", "intelligent-dietary-defaults", "surgical-flogging", "no-solitary-snacking"],
+      "episodes": [2, 3, 15, 23, 24, 28, 29, 34, 40, 46, 48, 70, 83, 102, 105]
+    },
+    {
+      "label": "Exercise",
+      "keywords": ["fitness", "workout", "physical activity", "movement"],
+      "systems": ["shovelglove", "urban-ranger", "lawful-good-biker", "zeno-exercise-plan", "fourteen-minutes"],
+      "episodes": [4, 5, 6, 20, 29, 31, 38, 39, 69, 85, 90]
+    },
+    {
+      "label": "Finance",
+      "keywords": ["money", "investing", "investment", "portfolio", "asset allocation"],
+      "systems": ["spaghetti-western-allocation"],
+      "episodes": [107]
+    },
+    {
+      "label": "Goals & planning",
+      "keywords": ["resolutions", "goal setting", "priorities"],
+      "systems": ["chain-self-command", "personal-olympics", "monthly-resolution", "allocation-mind", "aristocal"],
+      "episodes": [16, 17, 18, 32, 44, 82, 95, 104]
+    },
+    {
+      "label": "Habit design",
+      "keywords": ["habit formation", "building habits", "tweaks"],
+      "systems": ["good-redundancy", "monthly-resolution", "habit-traffic-light", "mantrafication", "negative-tracking"],
+      "episodes": [1, 9, 10, 11, 12, 13, 14, 16, 21, 35, 36, 37, 47, 51, 56, 103]
+    },
+    {
+      "label": "Habit tracking",
+      "keywords": ["streaks", "habit tracker", "logging", "spreadsheets"],
+      "systems": ["habit-traffic-light", "negative-tracking", "habitcal", "lifelog", "greenishness", "surgical-flogging"],
+      "episodes": [11, 12, 30, 55, 70, 96, 101]
+    },
+    {
+      "label": "Interpersonal Relationships",
+      "keywords": ["communication", "arguments", "bickering", "conversation"],
+      "systems": ["last-wordism", "my-friend-chatgpt"],
+      "episodes": [71, 76]
+    },
+    {
+      "label": "Journaling & reflection",
+      "keywords": ["diary", "journal", "self-knowledge", "self-reflection"],
+      "systems": ["microreflection", "aristotelian-self-portrait", "aristocal", "bracket-journaling", "lifelog", "mantrafication"],
+      "episodes": [27, 51, 55, 77, 97, 99, 100, 104]
+    },
+    {
+      "label": "Learning & reading",
+      "keywords": ["study", "books", "education"],
+      "systems": ["audiodidact", "study-habit", "narralogue"],
+      "episodes": [26, 29, 59, 60, 106, 109]
+    },
+    {
+      "label": "Motivation",
+      "keywords": ["willpower", "incentives", "rewards", "encouragement"],
+      "systems": ["motive-mixologist", "posifactive", "personal-olympics", "greenishness", "loose-lips", "mantrafication", "zeno-exercise-plan"],
+      "episodes": [17, 51, 57, 58, 86, 90, 92, 96, 100]
+    },
+    {
+      "label": "Self-talk",
+      "keywords": ["inner critic", "inner voice"],
+      "systems": ["demihuman", "demogorgon-vs-asmodeus", "mantrafication", "posifactive", "vc-cat"],
+      "episodes": [27, 51, 52, 57, 61, 73, 79, 80, 100]
+    },
+    {
+      "label": "Setbacks & recovery",
+      "keywords": ["failure", "slip-ups", "starting over", "resilience"],
+      "systems": ["vc-cat", "good-redundancy", "greenishness", "zeno-exercise-plan", "monthly-resolution"],
+      "episodes": [16, 22, 41, 56, 61, 69, 90, 96]
+    },
+    {
+      "label": "Smoking",
+      "keywords": ["tobacco", "cigarettes", "cigars"],
+      "systems": ["low-smoking"],
+      "episodes": [50, 62]
+    },
+    {
+      "label": "Technology",
+      "keywords": ["digital", "computers"],
+      "systems": ["right-relationship-robots", "apps-for-mentats", "my-friend-chatgpt", "digital-methadone", "weekend-luddite", "habitcal"],
+      "episodes": [7, 30, 66, 75, 76, 93, 108]
+    },
+    {
+      "label": "Tidiness",
+      "keywords": ["tidy", "tidying", "cleaning", "decluttering", "clutter", "housekeeping", "organizing"],
+      "systems": ["tidiness-for-demihumans", "practical-panpsychism"],
+      "episodes": [47, 74, 98]
+    },
+    {
+      "label": "Time management",
+      "keywords": ["productivity", "tasks", "to-do", "todo", "scheduling"],
+      "systems": ["timebox-lord", "personal-punch-cards", "scribal-filter", "chain-self-command", "aristocal", "proactive-procrastination"],
+      "episodes": [18, 19, 25, 32, 42, 43, 44, 53, 82, 88, 89, 104]
+    }
   ]
 }
