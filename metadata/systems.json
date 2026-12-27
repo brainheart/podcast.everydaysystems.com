@@ -97,9 +97,9 @@
     },
     {
       "label": "Anxiety & stress",
-      "keywords": ["worry", "mindfulness", "CBT", "calming down"],
-      "systems": ["mindful-bagful", "spider-hunter"],
-      "episodes": [65, 78, 80]
+      "keywords": ["anxiety and stress", "worry", "mindfulness", "CBT", "calming down"],
+      "systems": ["demogorgon-vs-asmodeus", "mindful-bagful", "spider-hunter"],
+      "episodes": [52, 65, 78, 80]
     },
     {
       "label": "Diet",
