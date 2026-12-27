@@ -122,6 +122,53 @@ def render_index_html(episodes: list[dict], system_catalog: dict | None = None, 
     )
 
 
+def episode_navigation(previous: dict | None, following: dict | None) -> str:
+    links = []
+    for episode, rel in ((previous, "prev"), (following, "next")):
+        if episode is None:
+            continue
+        number = int(episode["number"])
+        label = f"← Previous · Episode {number}" if rel == "prev" else f"Next · Episode {number} →"
+        links.append(
+            f'  <a rel="{rel}" href="../{number}/">'
+            f'<span>{label}</span> {escape(episode["title"])}</a>'
+        )
+    if not links:
+        return ""
+    return "\n".join(['<nav class="episode-nav" aria-label="Adjacent episodes">', *links, '</nav>', ''])
+
+
+def with_episode_navigation(html: str, navigation: str) -> str:
+    """Refresh just the navigation around the player and transcript."""
+    html = re.sub(r'<nav class="episode-nav"[^>]*>.*?</nav>\n?', '', html, flags=re.S)
+    summary = re.search(r'<p>In this episode:.*?</p>\n', html, re.S)
+    # A few older pages have no byline, or no footer at all.
+    footer = re.search(r'^<p>By <a href="mailto:|^<p>©|^</div>\s*</body>', html, re.M)
+    if not summary or not footer or footer.start() < summary.end():
+        raise ValueError("Cannot locate the episode summary and transcript boundaries")
+    return (html[:summary.end()] + navigation + html[summary.end():footer.start()]
+            + navigation + html[footer.start():])
+
+
+def update_episode_pages(episodes: list[dict], directory: Path) -> int:
+    ordered = sorted(episodes, key=lambda ep: int(ep["number"]))
+    updates = {}
+    for i, episode in enumerate(ordered):
+        path = directory / str(int(episode["number"])) / "index.html"
+        original = path.read_text(encoding="utf-8")
+        previous = ordered[i - 1] if i else None
+        following = ordered[i + 1] if i + 1 < len(ordered) else None
+        try:
+            page = with_episode_navigation(original, episode_navigation(previous, following))
+        except ValueError as error:
+            raise ValueError(f"{path}: {error}") from error
+        if page != original:
+            updates[path] = page
+    for path, page in updates.items():
+        path.write_text(page, encoding="utf-8")
+    return len(updates)
+
+
 def render_sitemap_xml(episodes: list[dict]) -> str:
     urls = [
         f"{SITE_URL}/",

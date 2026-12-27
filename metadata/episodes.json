@@ -1930,13 +1930,12 @@
     "image_files": [],
     "length_minutes": 13,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "no-s-diet",
         "shovelglove",
         "glass-ceiling",
-        "weekend-luddite"
-      ],
-      "mentions": [
+        "weekend-luddite",
         "habitcal",
         "monthly-resolution"
       ]

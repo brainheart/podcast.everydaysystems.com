@@ -2,6 +2,7 @@ import json
 import re
 import sys
 import unittest
+from html import escape
 from pathlib import Path
 
 
@@ -138,6 +139,38 @@ class RenderIndexHtmlTests(unittest.TestCase):
             podcast_index.render_index_html([], CATALOG, template="<p>no markers</p>")
 
 
+class EpisodeNavigationTests(unittest.TestCase):
+    def test_archive_links_are_titled_and_point_to_adjacent_episodes(self):
+        episodes = sorted(json.loads((ROOT / "metadata/episodes.json").read_text()),
+                          key=lambda ep: ep["number"])
+        for i, episode in enumerate(episodes):
+            path = ROOT / "episode" / str(episode["number"]) / "index.html"
+            html = path.read_text()
+            blocks = re.findall(r'<nav class="episode-nav".*?</nav>', html, re.S)
+            with self.subTest(number=episode["number"]):
+                self.assertEqual(len(blocks), 2)
+                self.assertEqual(blocks[0], blocks[1])
+                for rel, j in (("prev", i - 1), ("next", i + 1)):
+                    if not 0 <= j < len(episodes):
+                        self.assertNotIn(f'rel="{rel}"', blocks[0])
+                        continue
+                    neighbor = episodes[j]
+                    self.assertIn(f'rel="{rel}" href="../{neighbor["number"]}/"', blocks[0])
+                    self.assertIn(escape(neighbor["title"]), blocks[0])
+
+    def test_refresh_replaces_old_links_and_preserves_transcript(self):
+        html = '<p>In this episode: Summary.</p>\n<p>Transcript.</p>\n<p>By <a href="mailto:author">Author</a></p>'
+        first = {"number": 1, "title": "A & B"}
+        third = {"number": 3, "title": "New <title>"}
+        original = podcast_index.episode_navigation(first, None)
+        updated = podcast_index.episode_navigation(first, third)
+        page = podcast_index.with_episode_navigation(html, original)
+        page = podcast_index.with_episode_navigation(page, updated)
+        self.assertIn("New &lt;title&gt;", page)
+        self.assertEqual(page.replace(updated, ""), html)
+        self.assertEqual(podcast_index.with_episode_navigation(page, updated), page)
+
+
 class RenderSitemapXmlTests(unittest.TestCase):
     def test_renders_root_and_episode_urls(self):
         episodes = [{"number": 10}, {"number": 9}]
@@ -173,8 +206,10 @@ class MetadataTests(unittest.TestCase):
             self.assertEqual(len(focus), len(set(focus)), episode["number"])
             self.assertEqual(len(mentions), len(set(mentions)), episode["number"])
 
-    def test_state_of_the_systems_references_are_mentions(self):
-        reviews = [ep for ep in self.episodes if "state of the systems" in ep["title"].lower()]
+    def test_annual_review_references_are_mentions(self):
+        reviews = [ep for ep in self.episodes
+                   if "state of the systems" in ep["title"].lower()
+                   or ep["title"] == "2007 Annual Compliance Review"]
         self.assertTrue(reviews)
         for review in reviews:
             self.assertEqual(review["systems"]["focus"], [], review["title"])

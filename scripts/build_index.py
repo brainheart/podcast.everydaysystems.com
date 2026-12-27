@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate index.html and sitemap.xml from metadata/episodes.json.
+"""Generate the index, sitemap and adjacent episode links from episode metadata.
 
 Usage:
     python scripts/build_index.py [--out ALT_FILE]
@@ -14,7 +14,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from podcast_index import render_index_html, render_sitemap_xml
+from podcast_index import render_index_html, render_sitemap_xml, update_episode_pages
 
 ROOT = Path(__file__).resolve().parent.parent
 META = ROOT / 'metadata' / 'episodes.json'
@@ -40,6 +40,9 @@ def main():
     args = parser.parse_args()
     out_path = Path(args.out).resolve() if args.out else DEFAULT_OUT
     episodes = load_meta()
+    if not args.out:
+        changed = update_episode_pages(episodes, ROOT / 'episode')
+        print(f"Updated navigation on {changed} episode pages.")
     out_path.write_text(render_index_html(episodes, load_system_catalog()), encoding='utf-8')
     print(f"Wrote {out_path} with {len(episodes)} episodes.")
     if not args.out:
