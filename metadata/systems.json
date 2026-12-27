@@ -90,12 +90,6 @@
   ],
   "topics": [
     {
-      "label": "Alcohol",
-      "keywords": ["drinking", "drinks", "booze"],
-      "systems": ["glass-ceiling"],
-      "episodes": [8, 67, 87, 101]
-    },
-    {
       "label": "Annual reviews",
       "keywords": ["state of the systems", "year in review"],
       "systems": [],
@@ -158,6 +152,13 @@
       "episodes": [17, 51, 57, 58, 86, 90, 92, 96, 100]
     },
     {
+      "label": "Psychoactive substances",
+      "aliases": ["alcohol", "smoking"],
+      "keywords": ["drinking", "drinks", "booze", "tobacco", "cigarettes", "cigars"],
+      "systems": ["glass-ceiling", "low-smoking"],
+      "episodes": [8, 50, 62, 67, 87, 101]
+    },
+    {
       "label": "Reflection",
       "aliases": ["journaling & reflection"],
       "keywords": ["diary", "journal", "self-knowledge", "self-reflection"],
@@ -175,12 +176,6 @@
       "keywords": ["failure", "slip-ups", "starting over", "resilience"],
       "systems": ["vc-cat", "good-redundancy", "greenishness", "zeno-exercise-plan", "monthly-resolution"],
       "episodes": [16, 22, 41, 56, 61, 69, 90, 96]
-    },
-    {
-      "label": "Smoking",
-      "keywords": ["tobacco", "cigarettes", "cigars"],
-      "systems": ["low-smoking"],
-      "episodes": [50, 62]
     },
     {
       "label": "Technology",

@@ -20,8 +20,11 @@ const base = process.argv[2] || 'http://127.0.0.1:8766';
     assert.equal(await page.locator('#topic option:checked').textContent(),'Technology (8 systems)');
     assert.deepEqual(await results(),[108,94,93,89,76,75,66,30,7]);
     assert.equal(await page.locator('#topic option[value="moderation"]').count(),0);
-    await page.locator('#topic').selectOption('alcohol');
-    assert.deepEqual(await results(),[101,87,67,8]);
+    for (const topic of ['alcohol','smoking','psychoactive+substances']) {
+      await page.goto(base + '/?topic=' + topic);
+      assert.equal(await page.locator('#topic option:checked').textContent(),'Psychoactive substances (2 systems)');
+      assert.deepEqual(await results(),[101,87,67,62,50,8]);
+    }
     await page.locator('#topic').selectOption('finance');
     assert.deepEqual(await results(),[107]);
     await page.locator('#topic').selectOption('interpersonal relationships');
