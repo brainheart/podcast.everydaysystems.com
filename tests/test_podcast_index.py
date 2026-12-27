@@ -51,6 +51,7 @@ class RenderEpisodeRowTests(unittest.TestCase):
 
         self.assertIn('<a href="episode/2/">Episode 2</a>', html)
         self.assertIn('<td class="episode-date">—</td>', html)
+        self.assertIn('<td class="episode-topics">—</td>', html)
         self.assertIn('<td class="episode-length">—</td>', html)
 
     def test_escapes_title_blurb_and_date(self):
@@ -89,6 +90,15 @@ class RenderEpisodeRowTests(unittest.TestCase):
 
 
 class RenderIndexHtmlTests(unittest.TestCase):
+    def test_topics_in_static_html_follow_episode_assignments(self):
+        catalog = {**CATALOG, "topics": [
+            {"label": "Anxiety & stress", "episodes": [52]},
+            {"label": "Motivation", "episodes": [52, 57]},
+            {"label": "Learning", "episodes": [109]},
+        ]}
+        html = podcast_index.render_index_html([{"number": 52}], catalog, template=MINI_TEMPLATE)
+        self.assertIn('<td class="episode-topics">Anxiety &amp; stress, Motivation</td>', html)
+
     def test_renders_rows_count_and_inline_data_in_descending_order(self):
         episodes = [
             {"number": 9, "title": "Second", "release_date": "2026-01-09", "blurb": "Two"},

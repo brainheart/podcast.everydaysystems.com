@@ -78,11 +78,13 @@ def render_system_tags(ep: dict, systems_by_id: dict[str, dict], visible_limit: 
     return '<div class="system-tags" aria-label="Episode systems">' + "".join(visible) + "</div>"
 
 
-def render_episode_row(ep: dict, systems_by_id: dict[str, dict] | None = None) -> str:
+def render_episode_row(ep: dict, systems_by_id: dict[str, dict] | None = None,
+                       topics: list[dict] | None = None) -> str:
     num = int(ep["number"])
     title = escape(ep.get("title") or f"Episode {num}")
     date = escape(ep.get("release_date") or "—")
     blurb = escape(ep.get("blurb") or "")
+    labels = [topic["label"] for topic in topics or [] if num in topic["episodes"]]
     length = ep.get("length_minutes") or ""
     return "\n".join([
         "        <tr>",
@@ -90,6 +92,7 @@ def render_episode_row(ep: dict, systems_by_id: dict[str, dict] | None = None) -
         f'          <td class="episode-date">{date}</td>',
         f'          <td class="episode-title"><a href="episode/{num}/">{title}</a></td>',
         f'          <td class="episode-description">{blurb}{render_system_tags(ep, systems_by_id or {})}</td>',
+        f'          <td class="episode-topics">{escape(", ".join(labels) or "—")}</td>',
         f'          <td class="episode-length">{length if length else "—"}</td>',
         "        </tr>",
     ])
@@ -105,7 +108,7 @@ def render_index_html(episodes: list[dict], system_catalog: dict | None = None, 
     system_catalog = system_catalog or {"groups": [], "systems": []}
     systems_by_id = enrich_systems(system_catalog)
     ordered = sorted(episodes, key=lambda ep: int(ep["number"]), reverse=True)
-    rows = "\n".join(render_episode_row(ep, systems_by_id) for ep in ordered)
+    rows = "\n".join(render_episode_row(ep, systems_by_id, system_catalog.get("topics")) for ep in ordered)
     count = f"<strong>{len(ordered)}</strong> episodes"
     template = template if template is not None else TEMPLATE_PATH.read_text(encoding="utf-8")
     for marker in (ROWS_MARKER, COUNT_MARKER, DATA_MARKER):

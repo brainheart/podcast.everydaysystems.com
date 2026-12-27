@@ -586,6 +586,18 @@
     .episode-title a { color: var(--link); text-decoration: none; }
     .episode-title a:hover { text-decoration: underline; }
     .episode-description { min-width: 320px; line-height: 1.4; }
+    .episode-topics { width: 166px; min-width: 140px; font-size: 12px; }
+    .episode-topics button {
+      display: block;
+      padding: 2px 0;
+      border: 0;
+      background: transparent;
+      color: var(--link);
+      text-align: left;
+      cursor: pointer;
+    }
+    .episode-topics button:hover,
+    .episode-topics button[aria-pressed="true"] { text-decoration: underline; }
     .episode-length { color: var(--muted); }
 
     .system-tags {
@@ -658,9 +670,37 @@
       header.page-head { margin-bottom: 12px; }
       .search-field { flex-basis: 100%; max-width: none; }
       .clear-filters { margin-left: 0; }
-      .table-wrap { overflow-x: auto; }
-      th { position: static; }
-      .episode-description { min-width: 260px; }
+    }
+
+    @media (max-width: 940px) {
+      /* Keep the topics and description visible together on small screens. */
+      table, thead, tbody { display: block; }
+      thead tr { display: flex; flex-wrap: wrap; background: var(--soft); }
+      th { position: static; flex: auto; font-size: 10px; }
+      th.static { display: none; }
+      th button, th.numeric button { justify-content: center; gap: 3px; padding: 11px 4px; }
+      tbody tr {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        gap: 5px 12px;
+        padding: 12px;
+        border-bottom: 1px solid var(--line);
+      }
+      tbody tr:last-child { border-bottom: 0; }
+      tbody tr:hover { background: #f3f3f3; }
+      td { border: 0; padding: 0; overflow-wrap: anywhere; }
+      .episode-number::before { content: "#"; }
+      .episode-length { grid-area: 1 / 3; }
+      .episode-length::after { content: " min"; }
+      .episode-title, .episode-description, .episode-topics, .no-results {
+        grid-column: 1 / -1;
+        min-width: 0;
+        width: auto;
+      }
+      .episode-title { font-size: 15px; }
+      .episode-topics { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; }
+      .episode-topics::before { content: "Topics"; color: var(--muted); }
+      .episode-topics button { padding-block: 5px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -737,6 +777,7 @@
           <th scope="col" data-column="date" aria-sort="none"><button type="button">Date <span class="sort-indicator">⇅</span></button></th>
           <th scope="col" data-column="title" aria-sort="none"><button type="button">Title <span class="sort-indicator">⇅</span></button></th>
           <th scope="col" class="static">Description &amp; systems</th>
+          <th scope="col" data-column="topics" aria-sort="none"><button type="button">Topics <span class="sort-indicator">⇅</span></button></th>
           <th scope="col" class="numeric" data-column="length" aria-sort="none"><button type="button"><span class="sort-indicator">⇅</span>Min</button></th>
         </tr>
       </thead>
@@ -757,8 +798,8 @@
   (() => {
     'use strict';
 
-    const VALID_SORTS = ['number', 'date', 'title', 'length'];
-    const DEFAULT_DIRECTION = { number: 'desc', length: 'desc', date: 'desc', title: 'asc' };
+    const VALID_SORTS = ['number', 'date', 'title', 'topics', 'length'];
+    const DEFAULT_DIRECTION = { number: 'desc', length: 'desc', date: 'desc', title: 'asc', topics: 'asc' };
 
     const state = {
       query: '',
@@ -858,6 +899,10 @@
         if (state.sort === 'length') comparison = Number(a.length_minutes) - Number(b.length_minutes);
         if (state.sort === 'date') comparison = String(a.release_date || '').localeCompare(String(b.release_date || ''));
         if (state.sort === 'title') comparison = String(a.title || '').localeCompare(String(b.title || ''), undefined, { sensitivity: 'base' });
+        if (state.sort === 'topics') {
+          if (!a.topics.length || !b.topics.length) return b.topics.length - a.topics.length || b.number - a.number;
+          comparison = a.topics.map(t => t.label).join(', ').localeCompare(b.topics.map(t => t.label).join(', '));
+        }
         if (comparison === 0) comparison = Number(a.number) - Number(b.number);
         return comparison * multiplier;
       });
@@ -902,11 +947,18 @@
       return `<div class="system-tags" aria-label="Episode systems">${visible}${more}</div>`;
     }
 
+    function topicsHtml(episode) {
+      return episode.topics.map(({ label }) => {
+        const value = label.toLowerCase();
+        return `<button type="button" data-topic="${escapeHtml(value)}" aria-pressed="${state.topic === value}">${escapeHtml(label)}</button>`;
+      }).join(' ') || '—';
+    }
+
     function renderTable() {
       const filtered = filteredEpisodes();
       const sorted = sortedEpisodes(filtered);
       if (!sorted.length) {
-        tbody.innerHTML = '<tr><td colspan="5" class="no-results">No episodes match these filters. <button type="button" id="no-results-clear">Clear all</button></td></tr>';
+        tbody.innerHTML = '<tr><td colspan="6" class="no-results">No episodes match these filters. <button type="button" id="no-results-clear">Clear all</button></td></tr>';
         tbody.querySelector('#no-results-clear').addEventListener('click', clearAll);
       } else {
         tbody.innerHTML = sorted.map((episode) => `
@@ -915,6 +967,7 @@
             <td class="episode-date">${escapeHtml(episode.release_date || '—')}</td>
             <td class="episode-title"><a href="episode/${Number(episode.number)}/">${escapeHtml(episode.title || `Episode ${episode.number}`)}</a></td>
             <td class="episode-description">${escapeHtml(episode.blurb || '')}${tagsHtml(episode)}</td>
+            <td class="episode-topics">${topicsHtml(episode)}</td>
             <td class="episode-length">${Number(episode.length_minutes) || '—'}</td>
           </tr>
         `).join('');
@@ -1124,11 +1177,20 @@
       });
     });
 
-    topicSelect.addEventListener('change', () => {
-      state.topic = topicSelect.value;
+    function setTopic(value) {
+      state.topic = topicSelect.value = value;
       syncUrl();
       renderActiveFilters();
       renderTable();
+    }
+
+    topicSelect.addEventListener('change', () => setTopic(topicSelect.value));
+    tbody.addEventListener('click', (event) => {
+      const button = event.target.closest('[data-topic]');
+      if (!button) return;
+      const value = button.dataset.topic;
+      setTopic(value === state.topic ? '' : value);
+      topicSelect.focus();
     });
 
     searchInput.addEventListener('input', () => {
@@ -1205,8 +1267,8 @@
       catalog = data.systems;
       const topics = catalog.topics || [];
       for (const topic of topics) {
-        const count = topic.systems.length;
-        const label = `${topic.label} (${count} ${count === 1 ? 'system' : 'systems'})`;
+        const count = topic.episodes.length;
+        const label = `${topic.label} (${count} ${count === 1 ? 'episode' : 'episodes'})`;
         topicSelect.add(new Option(label, topic.label.toLowerCase()));
       }
       topicSelect.hidden = !topics.length;
