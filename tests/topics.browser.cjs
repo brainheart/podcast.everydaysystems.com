@@ -12,6 +12,13 @@ const base = process.argv[2] || 'http://127.0.0.1:8766';
     await page.goto(base + '/');
     const results = async () => (await page.locator('.episode-number').allTextContents()).map(Number);
     const search = page.locator('#episode-search');
+    await page.locator('#topic').selectOption('lust');
+    assert.deepEqual(await results(),[94,63,50]);
+    for (const topic of ['self-talk','setbacks+%26+recovery']) {
+      await page.goto(base + '/?topic=' + topic);
+      assert.equal(await page.locator('#topic option:checked').textContent(),'Motivation (12 systems)');
+      assert.equal((await results()).length,20);
+    }
     await page.goto(base + '/?topic=habit+tracking');
     assert.equal(await page.locator('#topic').inputValue(),'habit management');
     assert.equal(await page.locator('#topic option:checked').textContent(),'Habit management (9 systems)');

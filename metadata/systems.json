@@ -146,10 +146,17 @@
       "episodes": [26, 29, 59, 60, 106, 109]
     },
     {
+      "label": "Lust",
+      "keywords": ["porn", "pornography", "carnal distraction"],
+      "systems": ["g-ray-vision"],
+      "episodes": [50, 63, 94]
+    },
+    {
       "label": "Motivation",
-      "keywords": ["willpower", "incentives", "rewards", "encouragement"],
-      "systems": ["motive-mixologist", "posifactive", "personal-olympics", "greenishness", "loose-lips", "mantrafication", "zeno-exercise-plan"],
-      "episodes": [17, 51, 57, 58, 86, 90, 92, 96, 100]
+      "aliases": ["self-talk", "setbacks & recovery"],
+      "keywords": ["willpower", "incentives", "rewards", "encouragement", "inner critic", "inner voice", "failure", "slip-ups", "starting over", "resilience"],
+      "systems": ["motive-mixologist", "posifactive", "personal-olympics", "greenishness", "loose-lips", "mantrafication", "zeno-exercise-plan", "demihuman", "demogorgon-vs-asmodeus", "vc-cat", "good-redundancy", "monthly-resolution"],
+      "episodes": [16, 17, 22, 27, 41, 51, 52, 56, 57, 58, 61, 69, 73, 79, 80, 86, 90, 92, 96, 100]
     },
     {
       "label": "Psychoactive substances",
@@ -164,18 +171,6 @@
       "keywords": ["diary", "journal", "self-knowledge", "self-reflection"],
       "systems": ["microreflection", "aristotelian-self-portrait", "aristocal", "bracket-journaling", "lifelog", "mantrafication"],
       "episodes": [27, 51, 55, 77, 97, 99, 100, 104]
-    },
-    {
-      "label": "Self-talk",
-      "keywords": ["inner critic", "inner voice"],
-      "systems": ["demihuman", "demogorgon-vs-asmodeus", "mantrafication", "posifactive", "vc-cat"],
-      "episodes": [27, 51, 52, 57, 61, 73, 79, 80, 100]
-    },
-    {
-      "label": "Setbacks & recovery",
-      "keywords": ["failure", "slip-ups", "starting over", "resilience"],
-      "systems": ["vc-cat", "good-redundancy", "greenishness", "zeno-exercise-plan", "monthly-resolution"],
-      "episodes": [16, 22, 41, 56, 61, 69, 90, 96]
     },
     {
       "label": "Technology",
