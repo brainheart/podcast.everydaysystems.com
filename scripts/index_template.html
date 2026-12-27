@@ -826,7 +826,7 @@
     }
 
     function topicTerms(topics) {
-      return topics.flatMap(topic => [topic.label, ...topic.keywords]);
+      return topics.flatMap(topic => [topic.label, ...(topic.aliases || []), ...topic.keywords]);
     }
 
     function matchesQuery(episode, query) {
@@ -1092,7 +1092,8 @@
     function hydrateFromUrl() {
       const params = new URLSearchParams(location.search);
       state.query = (params.get('q') || '').slice(0, 200);
-      topicSelect.value = (params.get('topic') || '').toLowerCase();
+      const topic = (params.get('topic') || '').toLowerCase();
+      topicSelect.value = catalog.topics?.find(t => t.aliases?.includes(topic))?.label.toLowerCase() || topic;
       state.topic = topicSelect.value;
       state.selectedSystems = (params.get('systems') || '')
         .split(',')
@@ -1203,7 +1204,11 @@
       episodes = [...data.episodes].sort((a, b) => Number(b.number) - Number(a.number));
       catalog = data.systems;
       const topics = catalog.topics || [];
-      for (const topic of topics) topicSelect.add(new Option(topic.label, topic.label.toLowerCase()));
+      for (const topic of topics) {
+        const count = topic.systems.length;
+        const label = `${topic.label} (${count} ${count === 1 ? 'system' : 'systems'})`;
+        topicSelect.add(new Option(label, topic.label.toLowerCase()));
+      }
       topicSelect.hidden = !topics.length;
       for (const episode of episodes) {
         episode.topics = topics.filter(topic => topic.episodes.includes(episode.number));

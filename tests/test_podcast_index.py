@@ -171,6 +171,8 @@ class MetadataTests(unittest.TestCase):
                          {key for t in topics for key in t["systems"]})
         numbers = {ep["number"] for ep in self.episodes}
         for topic in topics:
+            self.assertEqual(len(topic["systems"]), len(set(topic["systems"])), topic["label"])
+            self.assertEqual(len(topic["episodes"]), len(set(topic["episodes"])), topic["label"])
             self.assertTrue(set(topic["episodes"]) <= numbers, topic["label"])
             self.assertTrue(all(isinstance(k, str) and k for k in topic["keywords"]))
         tidy = next(t for t in topics if t["label"] == "Tidiness")
