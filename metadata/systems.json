@@ -67,6 +67,7 @@
     { "id": "proactive-procrastination", "name": "Proactive Procrastination", "group": "soul" },
     { "id": "demihuman", "name": "Demihuman", "group": "soul" },
     { "id": "tidiness-for-demihumans", "name": "Tidiness for Demihumans", "group": "soul", "keywords": ["Tidiness for Deminhumans"] },
+    { "id": "my-pet-demon", "name": "My Pet Demon", "group": "soul" },
     { "id": "practical-panpsychism", "name": "Practical Panpsychism", "group": "soul" },
 
     { "id": "habit-traffic-light", "name": "Habit Traffic Light", "group": "meta" },
@@ -155,7 +156,7 @@
       "label": "Motivation",
       "aliases": ["self-talk", "setbacks & recovery"],
       "keywords": ["willpower", "incentives", "rewards", "encouragement", "inner critic", "inner voice", "failure", "slip-ups", "starting over", "resilience"],
-      "systems": ["motive-mixologist", "posifactive", "personal-olympics", "greenishness", "loose-lips", "mantrafication", "zeno-exercise-plan", "demihuman", "demogorgon-vs-asmodeus", "vc-cat", "good-redundancy", "monthly-resolution"],
+      "systems": ["motive-mixologist", "posifactive", "personal-olympics", "greenishness", "loose-lips", "mantrafication", "zeno-exercise-plan", "demihuman", "demogorgon-vs-asmodeus", "my-pet-demon", "vc-cat", "good-redundancy", "monthly-resolution"],
       "episodes": [16, 17, 22, 27, 41, 51, 52, 56, 57, 58, 61, 69, 73, 79, 80, 86, 90, 92, 96, 100]
     },
     {

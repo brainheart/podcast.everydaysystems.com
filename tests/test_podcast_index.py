@@ -173,6 +173,13 @@ class MetadataTests(unittest.TestCase):
             self.assertEqual(len(focus), len(set(focus)), episode["number"])
             self.assertEqual(len(mentions), len(set(mentions)), episode["number"])
 
+    def test_state_of_the_systems_references_are_mentions(self):
+        reviews = [ep for ep in self.episodes if "state of the systems" in ep["title"].lower()]
+        self.assertTrue(reviews)
+        for review in reviews:
+            self.assertEqual(review["systems"]["focus"], [], review["title"])
+            self.assertTrue(review["systems"]["mentions"], review["title"])
+
     def test_topics_cover_systems_and_reference_existing_entries(self):
         topics = self.catalog["topics"]
         labels = [t["label"].lower() for t in topics]

@@ -209,14 +209,13 @@
     ],
     "length_minutes": 30,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "lifelog",
         "glass-ceiling",
         "spider-hunter",
         "greenishness",
-        "allocation-mind"
-      ],
-      "mentions": [
+        "allocation-mind",
         "no-s-diet",
         "intelligent-dietary-defaults",
         "shovelglove",
@@ -494,7 +493,8 @@
     ],
     "length_minutes": 25,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "no-s-diet",
         "shovelglove",
         "urban-ranger",
@@ -502,9 +502,7 @@
         "spider-hunter",
         "proactive-procrastination",
         "lifelog",
-        "personal-punch-cards"
-      ],
-      "mentions": [
+        "personal-punch-cards",
         "zeno-exercise-plan",
         "weekend-luddite",
         "audiodidact",
@@ -753,7 +751,8 @@
     "image_files": [],
     "length_minutes": 25,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "no-s-diet",
         "surgical-flogging",
         "shovelglove",
@@ -763,9 +762,7 @@
         "study-habit",
         "spider-hunter",
         "personal-punch-cards",
-        "lifelog"
-      ],
-      "mentions": [
+        "lifelog",
         "right-relationship-robots",
         "loose-lips",
         "good-redundancy"
@@ -808,7 +805,9 @@
     ],
     "length_minutes": 14,
     "systems": {
-      "focus": [],
+      "focus": [
+        "my-pet-demon"
+      ],
       "mentions": [
         "demogorgon-vs-asmodeus",
         "spider-hunter"
@@ -990,7 +989,8 @@
     ],
     "length_minutes": 20,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "no-s-diet",
         "surgical-flogging",
         "shovelglove",
@@ -1003,9 +1003,7 @@
         "posifactive",
         "mindful-bagful",
         "personal-punch-cards",
-        "lifelog"
-      ],
-      "mentions": [
+        "lifelog",
         "mantrafication",
         "good-redundancy"
       ]
@@ -1195,13 +1193,12 @@
     ],
     "length_minutes": 35,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "personal-punch-cards",
         "lifelog",
         "mantrafication",
-        "loose-lips"
-      ],
-      "mentions": [
+        "loose-lips",
         "no-s-diet",
         "shovelglove",
         "urban-ranger",
@@ -1232,7 +1229,8 @@
     "image_files": [],
     "length_minutes": 29,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "weekend-luddite",
         "audiodidact",
         "study-habit",
@@ -1240,9 +1238,7 @@
         "demogorgon-vs-asmodeus",
         "timebox-lord",
         "vc-cat",
-        "posifactive"
-      ],
-      "mentions": [
+        "posifactive",
         "shovelglove",
         "urban-ranger",
         "personal-punch-cards",
@@ -1263,15 +1259,14 @@
     "image_files": [],
     "length_minutes": 24,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "no-s-diet",
         "shovelglove",
         "urban-ranger",
         "lawful-good-biker",
         "glass-ceiling",
-        "low-smoking"
-      ],
-      "mentions": [
+        "low-smoking",
         "weekend-luddite",
         "audiodidact",
         "study-habit",
@@ -1461,7 +1456,8 @@
     "image_files": [],
     "length_minutes": 20,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "no-s-diet",
         "shovelglove",
         "urban-ranger",
@@ -1469,9 +1465,7 @@
         "study-habit",
         "timebox-lord",
         "personal-punch-cards",
-        "lifelog"
-      ],
-      "mentions": [
+        "lifelog",
         "lawful-good-biker",
         "glass-ceiling",
         "low-smoking",
@@ -1565,7 +1559,8 @@
     ],
     "length_minutes": 22,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "weekend-luddite",
         "audiodidact",
         "study-habit",
@@ -1573,9 +1568,7 @@
         "low-smoking",
         "lawful-good-biker",
         "chain-self-command",
-        "monthly-resolution"
-      ],
-      "mentions": [
+        "monthly-resolution",
         "no-s-diet",
         "shovelglove",
         "urban-ranger",
@@ -1598,13 +1591,12 @@
     ],
     "length_minutes": 16,
     "systems": {
-      "focus": [
+      "focus": [],
+      "mentions": [
         "no-s-diet",
         "shovelglove",
         "urban-ranger",
-        "glass-ceiling"
-      ],
-      "mentions": [
+        "glass-ceiling",
         "intelligent-dietary-defaults",
         "no-solitary-snacking"
       ]

@@ -8,6 +8,8 @@ for the publishing workflow and validation commands. Shared
 system names, family (group) colors, and IDs live in `metadata/systems.json`;
 episode relationships to those systems live in each episode's `systems.focus`
 and `systems.mentions` fields in `metadata/episodes.json`.
+For State of the Systems reviews, put all reviewed systems in
+`systems.mentions` and leave `systems.focus` empty.
 
 Both tables use `topics` in `metadata/systems.json`. For a new episode, add
 its number to the relevant topics' `episodes` lists. Add system IDs separately
