@@ -57,8 +57,9 @@ const base = process.argv[2] || 'http://127.0.0.1:8766';
     assert.deepEqual(await results(),[94,63,50]);
     for (const topic of ['self-talk','setbacks+%26+recovery']) {
       await page.goto(base + '/?topic=' + topic);
-      assert.equal(await page.locator('#topic option:checked').textContent(),'Motivation (20 episodes)');
-      assert.equal((await results()).length,20);
+      assert.equal(await page.locator('#topic option:checked').textContent(),'Motivation (21 episodes)');
+      assert.equal((await results()).length,21);
+      assert.ok((await results()).includes(68));
     }
     await page.goto(base + '/?topic=habit+tracking');
     assert.equal(await page.locator('#topic').inputValue(),'habit management');
