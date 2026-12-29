@@ -140,6 +140,16 @@ class RenderIndexHtmlTests(unittest.TestCase):
 
 
 class EpisodeNavigationTests(unittest.TestCase):
+    def test_episode_breadcrumbs_link_to_both_parents(self):
+        for page in (ROOT / "episode").glob("*/index.html"):
+            with self.subTest(page=page):
+                html = page.read_text(encoding="utf-8")
+                self.assertIn('href="/css/breadcrumbs.css', html)
+                self.assertIn(
+                    '<p class="breadcrumbs"><a href="https://everydaysystems.com">Everyday Systems</a> '
+                    '<span><a href="../../">Podcast</a></span> '
+                    f'<span>Episode {page.parent.name}</span></p>', html)
+
     def test_archive_links_are_titled_and_point_to_adjacent_episodes(self):
         episodes = sorted(json.loads((ROOT / "metadata/episodes.json").read_text()),
                           key=lambda ep: ep["number"])
