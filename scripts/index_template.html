@@ -1154,6 +1154,7 @@
         .filter((id, index, ids) => systemsById.has(id) && ids.indexOf(id) === index);
       state.selectedFamilies = (params.get('families') || '')
         .split(',')
+        .map(id => catalog.groups.find(group => group.aliases?.includes(id))?.id || id)
         .filter((id, index, ids) => groupsById.has(id) && ids.indexOf(id) === index);
       state.scope = params.get('scope') === 'focus' ? 'focus' : 'any';
       state.sort = VALID_SORTS.includes(params.get('sort')) ? params.get('sort') : 'number';

@@ -1,15 +1,10 @@
 {
   "groups": [
     {
-      "id": "body-input",
-      "label": "Body (input)",
-      "description": "Food and eating systems",
-      "color": "#9b3a2a"
-    },
-    {
-      "id": "body-output",
-      "label": "Body (output)",
-      "description": "Exercise and movement systems",
+      "id": "body",
+      "label": "Body",
+      "aliases": ["body-input", "body-output"],
+      "description": "Food, eating, exercise and movement systems",
       "color": "#2f7040"
     },
     {
@@ -32,16 +27,16 @@
     }
   ],
   "systems": [
-    { "id": "no-s-diet", "name": "No S Diet", "group": "body-input" },
-    { "id": "intelligent-dietary-defaults", "name": "Intelligent Dietary Defaults", "group": "body-input" },
-    { "id": "surgical-flogging", "name": "Surgical Flogging", "group": "body-input" },
-    { "id": "no-solitary-snacking", "name": "No Solitary Snacking", "group": "body-input" },
+    { "id": "no-s-diet", "name": "No S Diet", "group": "body" },
+    { "id": "intelligent-dietary-defaults", "name": "Intelligent Dietary Defaults", "group": "body" },
+    { "id": "surgical-flogging", "name": "Surgical Flogging", "group": "body" },
+    { "id": "no-solitary-snacking", "name": "No Solitary Snacking", "group": "body" },
 
-    { "id": "shovelglove", "name": "Shovelglove", "group": "body-output" },
-    { "id": "urban-ranger", "name": "Urban Ranger", "group": "body-output" },
-    { "id": "lawful-good-biker", "name": "Lawful Good Biker", "group": "body-output" },
-    { "id": "zeno-exercise-plan", "name": "Zeno's Exercise Progress Plan", "group": "body-output" },
-    { "id": "fourteen-minutes", "name": "14 Minutes of Anything", "group": "body-output" },
+    { "id": "shovelglove", "name": "Shovelglove", "group": "body" },
+    { "id": "urban-ranger", "name": "Urban Ranger", "group": "body" },
+    { "id": "lawful-good-biker", "name": "Lawful Good Biker", "group": "body" },
+    { "id": "zeno-exercise-plan", "name": "Zeno's Exercise Progress Plan", "group": "body" },
+    { "id": "fourteen-minutes", "name": "14 Minutes of Anything", "group": "body" },
 
     { "id": "glass-ceiling", "name": "Glass Ceiling", "group": "spirits" },
     { "id": "low-smoking", "name": "Low Smoking", "group": "spirits" },
