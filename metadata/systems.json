@@ -50,6 +50,8 @@
     { "id": "digital-methadone", "name": "Digital Methadone", "group": "soul" },
     { "id": "audiodidact", "name": "Audiodidact", "group": "soul" },
     { "id": "study-habit", "name": "Study Habit", "group": "soul" },
+    { "id": "combined-arms-reading", "name": "Combined Arms Reading", "group": "soul" },
+    { "id": "selective-echoing", "name": "Selective Echoing", "group": "soul" },
     { "id": "g-ray-vision", "name": "G-Ray Vision", "group": "soul" },
     { "id": "demogorgon-vs-asmodeus", "name": "Demogorgon vs. Asmodeus", "group": "soul" },
     { "id": "timebox-lord", "name": "Timebox Lord", "group": "soul" },
@@ -143,7 +145,7 @@
       "label": "Learning",
       "aliases": ["learning & reading"],
       "keywords": ["study", "books", "education"],
-      "systems": ["audiodidact", "study-habit", "narralogue"],
+      "systems": ["audiodidact", "study-habit", "combined-arms-reading", "selective-echoing", "narralogue"],
       "episodes": [26, 29, 59, 60, 106, 109]
     },
     {
