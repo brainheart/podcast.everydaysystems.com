@@ -1,0 +1,189 @@
+A little preamble
+
+Hi, this is Reinhard from Everyday Systems. The episode that follows is a revisit of my personal punch cards system for task management. But first, I have to tack on a little preamble because I recorded it thinking that I was going to shoot a corresponding video and then merge the two together. Alas, this did not pan out. And I make references to that nonexistent video that might be confusing in the absence of a few words of explanation.
+
+The idea was I was just going to follow along with the prerecorded audio and perform visually what I was describing, basically turning the audio recording into stage directions and letting me focus on one thing at a time. Not having much experience with video, this seemed like a clever approach to me. But half-assing video, it seems, yields considerably less satisfying results than my trademark just half-assing audio.
+
+So, after a few weeks of denial (I recorded it last month, hence the also confusing references to November), I have accepted the fact that this is never going to result in anything less than excruciating to watch, and at the cost of ten times the work I already put in. But the audio, I think, is fine and works on its own, especially if I sprinkle the transcript page with screenshots. So I’m going ahead and just releasing that.
+
+Thanks in advance for your forbearance with these quirks. I promise much more would have been required if I’d persisted in my original course.
+
+I have learned something valuable from this experience. If I have anything to offer the world, shooting and editing video is not it, and I just need to stick with the limited gifts I have and be grateful.
+
+Okay, on to the main episode.
+
+Personal Punch Cards
+
+Hi, this is Reinhard from Everyday Systems. Usually I stick with audio podcasts, but every 10 years or so, when I have something very visual I’d like to share, I make a video. The last ones have been about shovelglove, my sledgehammer workout routine.
+
+Today I’m going to take you through the process of making a personal punch card. This is my index card based daily todo list system I’ve been practicing and refining since 2006. So 20 years now. It’s a very visual process, so I wanted to show you.
+
+If you are listening to this episode without the video, I think it can still work, but you may want to take a look at the transcript page afterwards, which has a bunch of images as well as the full video.
+
+In a nutshell, this system is about taking an index card every day, a yellow 3x5 index card, lined on the front, blank on the back, filling the front of the card in with tasks you are committing to get done that day, and using the back of the card for tracking stuff and keeping notes. That may not seem revolutionary, and, truth be told, maybe it’s more reactionary than revolutionary. But my hope is by the end of this episode, when I’ve filled you in on some of the thinking behind it, and some procedural finesses, that you will at least be intrigued.
+
+The punch card metaphor is from ye olden days of computer programming, before graphical user interfaces or even screens, when people interacted with computers by sticking paper cards into them with holes punched into them encoding instructions. The idea is you’re giving yourself instructions. You are the programmer and the machine. It’s a system of self-command.
+
+Despite the retro-tech metaphor, the reverse skeuomorphism, as I like to call it, Personal Punch Cards is a very human way of todo listing. It’s almost luddite in a way. It gets you off your devices, at least for a bit. And it’s like, I can do this without a computer. I’m taking back this important function that we’ve ceded to the machines.
+
+Another reason I like using physical index cards instead of some app or computer program is because I respect the physical card more. It feels more real, more permanent. I can’t just hit undo. I could rip it up or throw it away but that’s a real, physical action. There’s a higher psychological barrier. I take the cards more seriously.
+
+The physicality of the cards is good. But the personal punch cards system isn’t just a physical thing; it’s a process.
+
+There are three daily stages of this process, and then also a weekly stage. I’m going to take you through them all now.
+
+Daily stage 1 · Initialization
+
+Every morning, set a timer for 7 minutes. This is the initialization stage for today’s new card: when I set it up with the bare minimum of tasks and structure for the rest of the day. I don’t actually usually bother with the timer much anymore, since I’ve internalized it so much. But in the beginning setting the timer can be helpful to keep you from obsessing too long. You can and will keep adding tasks to it all day long. This is just the initialization phase, it’s just about getting the bare minimum scaffolding in place.
+
+The front of the card
+
+I use yellow 3x5 index cards and I now strongly associate the color with this system. That association adds a layer of Pavlovian respect. I see the yellow and immediately think “personal punch cards” and everything that’s bound up with them. It puts me in the right frame of mind. White is too generic. Other colors are too dark and hard to read.
+
+A personal punch card has stuff on the front and stuff on the back. The first step of initialization is the front of the card, the side with the lines. This is where the tasks go, the tasks you are committing to getting done that day.
+
+I start by writing the date at the top of the card. I include the day of the week. There are certain tasks I mnemonically associate with specific week days so I want to hammer in day-of-the-week awareness.
+
+Then I write an L for life tasks on the top left hand corner, and a W for work tasks on the top right hand corner.
+
+I draw a line down the middle of the card to divide the card into two panels: life tasks and work tasks. I used to call them columns, but often I wind up having two columns on each side of the dividing line so now I’m calling the halves panels. Then I number 10 blank tasks in each panel because I always have at least 10 things to do in each category. I may have a second column in each panel, but I may not, so I don’t start by numbering there, I’ll just make sure to leave room when writing the tasks out to allow room for that second column. The idea of dividing the card like this is that it physically, visually nudges you to have some degree of work life balance. If there are way more tasks in one panel than the other, it’s asymmetric, it’s obvious and aesthetically jarring. The card allows some degree of lopsidedness, and some days are just going to be like that, but over time it nudges you to get a better balance.
+
+On weekends and holidays (S-days), unless there’s some crazy work deadline or emergency, I leave out the W panel. Then the whole card is just L. It’s a helpful reminder not to let workiness intrude too much on family and personal time.
+
+Then I’ll write out my daily mnemonic task phrase on the top left. I’ve got one for each day of the week. It’s a cutesy way of associating a series of weekly repeating tasks with a particular day of the week. Ideally all the tasks start with the first letter of that day, though I permit myself to use the first letter of another language that I am learning besides English. Today is Wednesday aka Mittwoch in German, so “Mikro Water Worldly” is my taskphrase. I’ll go through what each of those words means when I translate it to actual tasks in just a minute. Your daily task phrases, if you practice this part of it, will be very different than mine, obviously. This is just intended as an example.
+
+In the top right I’ll write my current rotating high level self-exhortation. Today, “allocation mind,” which I podcasted about last year. I rotate the exhortation every few weeks or months as I feel the need to prioritize something else. “Allocation mind” is one I come back to a lot. It reminds me that there are only so many hours in the day, and can’t make any more, and that I need to work as best as I can with this limitation and not rage against it. Again, depending on what you are struggling with, your self-exhortation will be different.
+
+Both of these phrases I’ll write in quotes to sort of visually convey the effect of me saying something to myself, exhorting myself. Why do I bother with this at all? With either of these phrases? Would I really forget them otherwise? I might not forget the content of them, exactly— although it is rather astonishing what I am capable of forgetting these days. But I definitely might conveniently overlook that I am still on the hook for them. So by writing them down again today I am explicitly accepting the obligation to do or consider them. It’s a commitment more than a reminder: a ritualized re-commitment.
+
+Ok, now for the tasks themselves. I’ll start with the tasks encoded in my task phrase.
+
+Writing them on the top of the card in this cutesy task phrase form and then again as explicit tasks below is redundant. You could say it’s inefficient on a mechanical level, but it saves me time, because no head scratching. The taskphrase catapults them into my brain. And then I want to be able to budget for them and process them and get credit for them like any other task so they need to go into the list too. It’s redundancy, but it’s good redundancy.
+
+In this case, mikro means “clean the microwave.”
+
+“Water” expands to two tasks: “water the plants,” and “check the bucket in the basement for leaks.”
+
+“Worldly” means care of my “worldly affairs,” that is, go through my physical inbox to file any mail that needs to be filed, chuck what doesn’t, and queue up new tasks for any bills there that need to be paid.
+
+Then I’ll add other tasks for the day that jump out at me that I want to get done that day. But at this point, in the initialization phase, It’s not an exhaustive list. These are just starter tasks that I think are important, that occur to me as I’m writing, that I don’t want to forget, and that I think I can actually do. I don’t want to write anything here that I don’t think I can actually do today. Writing a task here is a commitment to get it done.
+
+If I don’t know if I want to make that commitment, but don’t want to forget it either, I can write it on the back of the card or, if I have it handy, I can put it in my calendar for a future date. I will continue to add additional tasks to the card during the course of the day so I don’t have to stress about anticipating everything I’m going to do right now during these seven minutes.
+
+I number my tasks, but there isn’t really any significance to the order. I give them numbers just to make the tasks en masse feel more official and important. Numbers have a funny way of doing that. The numbers also help so I can see at a glance how many tasks I’m dealing with. Ideally the priority tasks would come first, but it would take more much time to figure that out than it’s worth, and sometimes the higher priority task only becomes apparent mid-day, after I’ve already added a bunch of other stuff.
+
+I write each task as concisely as I can because I want to make sure to leave room for a second column in each panel in case the number of life or work tasks spill over beyond 10, which they usually do. Sometimes it’s so concise it’s almost like a secret code language. It can get a little squooshed, but I’m writing for myself, and as long as I can decipher what I mean, that’s enough.
+
+The back of the card
+
+When I first came up with personal punch cards, the front of the card was basically it. The back of the card was just for notes and tasks I didn’t want to forget but also didn’t want to commit to for that day.
+
+Now the back of the card has become quite involved. I use it for tracking stuff. Some stuff I track with numbers. Other stuff I track with simple yes/no checkmarks. Yet other stuff I write a mini qualitative journal entry about – “micro reflections.” I’ve evolved a complex system of hieroglyphs and nested boxes to indicate what goes where.
+
+It’s very personalized. Your back of the card, if you do this, will likely look very different than what I’m showing you in this video even if the front of your card doesn’t. There’s a lot here, as you can see. And it’s weird. So I’m going to gloss over the details of what I do more quickly than I did with the front of the card. I’m just going to point out examples of some of the things I’m tracking rather than go through every single one. This is more about inspiration to find your own weird stuff than copying what I do exactly.
+
+Big picture, the important part is: the front of the card is for tasks you are committing to that day, the back of the card is for tracking and notes.
+
+When I do the back of the card, I orient it vertically, portrait mode, because I’m going to subdivide it several times and if the card is narrower I don’t have to draw straight lines quite as far across. It’s just physically easier.
+
+At the top I draw three rows. This is my quantitative tracking section. The first row is for tracking body related metrics, diet and exercise. The second row is for tracking soul related metrics, study and creative undertakings. The third row is for tracking spirits related metrics, alcohol and other psychopharmaceuticals.
+
+The body tracking row gets divided into six boxes. In some of these I’ll draw a little glyph to indicate what I’m tracking, like a little No-S diet symbol in the box where I will note whether I succeeded or failed to adhere to the No S Diet if it was an N-day, or if it was an exempt day. In habitcal terms, whether I got a green, red or yellow. Or a little sledgehammer where I track how many reps of what weight shovelglove I did. Or a pair of walking legs to indicate whether I practice urban ranger, whether I took an outside walk at some point during the day, either a pleasure walk or a purposeful walk to get somewhere. Etc. I have a bunch of these little personal hieroglyphs.
+
+Now the soul tracking row. In the first half, the left half, I track 9 distinct things. That’s too much to divide into little sub boxes, or come up with hieroglyphics for, so I write a 9 letter tracking acronym, a “trackronym,” and track each metric under the corresponding letter. My soul trackronym is FRABCRYMS. Each letter stands for a metric I am tracking, and under each letter, during the course of the day, I will put a number, either a one to indicate that I did it, or a number indicating the number of minutes I did it, depending on how I’m tracking each one. If I didn’t do it at all I stick a dash.
+
+In the right half, I do some more detailed tracking about two of the letters in FRABCRYMS. This is like the “show your work” section on a math test. I draw a little glyph of an open book in the top half and I’ll then write what books I read that day if any and for how many minutes each. If there are multiple sessions for a book I’ll write the minutes for each. At the end of the day I will add up the minutes and stick them under the S for study in FRABCRYMS. Same thing underneath for creative projects, like working on my podcast scripts. I’ll tally up the minutes I spent on them and put the total under C for creative.
+
+Now the spirits tracking row.
+
+The right half is for alcohol. I draw a little wine glass glyph to identify it. I note here any alcoholic beverages I’ve consumed. I only drink on S-days, so most days I have nothing to record here.
+
+The left half I identify with a little pill glyph, a circle with a line through it. This is for tracking ativan or, back when I was taking them (I don’t anymore), melatonin or benadryl for sleep. Most days it is also blank.
+
+At the bottom of the card I also draw three rows, corresponding to the top three rows. This is my qualitative tracking section, my microreflections. Here too, the three rows are for body, soul and spirits. The idea is that while I’m tracking numbers for each of these categories on the top of the card, here on the bottom I have space for a little mini journal entry about each one.
+
+In the body track, “B-o,” and a little stick figure glyph, I write notes about any pain or injuries I’m experiencing. This is helpful so I have real data around when an injury started and can figure out if countermeasures are working or if I need to try something else.
+
+In the soul track, “S-o,” I write my mood score and any notes. It’s like a mini one line diary entry. I started this a few years ago when I was going through a tough time and it’s been gratifying to see the scores and tone of the notes improve.
+
+In the spirits track, “S-p,” if I have a glass ceiling or ativan ceiling overage, or a low smoking incident, I jot down a few notes about the circumstances here. Partially to document and partially to disincentivize future transgressions because writing them out is embarrassing and tiresome (negative tracking). Usually, thankfully, I have nothing to write and just draw a checkmark to indicate that.
+
+So what goes in the gigantic middle of the card?
+
+This is for stuff I seasonally or temporarily track, free-form notes that don’t have anywhere else to go, and stuff I’m testing out and might eventually get moved to the top metrics rows or bottom qualitative rows.
+
+Typically, recently, I draw a vertical line through it dividing it into 2 panels.
+
+The left panel is for flogging if I am doing it. That’s my conditional food logging when I go over my weight threshold. Then I’ll write, high level, what I eat for each meal. The idea is that logging is a pain and embarrassing so a disincentive to overeat because I want to avoid that pain. More negative tracking.
+
+The right panel is for spider hunter, my CBT for anxiety game.
+
+Then at the bottom I’ve got two mini-areas for two more trackronyms.
+
+DAMN (D-A-M-N) for language learning habit tracking. It’s in a little partial speech bubble because it’s all about learning to speak another language. And then SPM (S-P-M) in a partial thought bubble for various kinds of reflective practices I do. DAMN SP[A]M. Fun to say, easy to remember.
+
+That’s it for the card initialization phase. The newly initialized card now goes into my wallet. I will update it throughout the day, adding and crossing off tasks, filling in metrics and microreflection entries.
+
+I always carry around my punch card for the day in my wallet. Also any other punch cards I haven’t fully processed yet, that haven’t had all their tasks crossed out yet or been retired. So the current week’s worth, along with maybe a couple older stragglers. Newest on top. Their 3x5 inch size is just right for stuffing in there. And the yellow makes them easy to see and recognize in my black wallet so I can fish them out quickly.
+
+Daily stage 2 · Continuous updates
+
+Daily stage two happens sporadically all day long and mostly it is pretty much what you would expect. Whenever a new task occurs to me, I add it to the card. When I’ve done something, I eagerly cross out the task. When I have a metric to fill in, I fill it in.
+
+But there are a few finesses and special situations I’d like to point out.
+
+When I sit down in front of my computer to start my work day, usually a couple hours at least after the initialization phase, the first work task I will do is look at my microsoft outlook work calendar and add any tasks and meetings I have there to my card. And vice versa, if I have anything on my card that will require a dedicated block of time, I make sure to stick it in my calendar. If stuff occurs to me that I want to make sure not to forget for a future day, I will put that in the calendar rather than on my card. Because my card is just for things I want to accomplish today. Between the card and the calendar, I do not need any other planning system. There is some redundancy between the card and the calendar, tasks that go in both places. This is OK. It’s good redundancy. It helps ensure that I stay on track despite turbulence.
+
+I actually make this calendar-card reconciliation a task on my card (and in my calendar). It’s usually the first task in my work column.
+
+As I’m adding tasks throughout the day, sometimes I’ll write down and immediately cross off a task if it occurs to me that I’ve done it. It’s not something I have to remember to do anymore, because it’s done, but I want to retroactively give myself credit. Retroactive tasking like this is a good technique for feeling productive and thereby increasing your morale so you actually become more productive.
+
+In a perfect world, I’d have no more than 10 tasks in each panel every day, one per lined row, but it’s not unusual for me to have more, and for them to spill over into a second work or life column. I write really small to budget for this, with a superfine .38 millimeter point pen, so there is room for a second column in each panel. Although permitted, and honestly, not unusual, spillover is a sign that I’m maybe undertaking too much. It’s my first visual speed bump for task hubris. And there isn’t room for more tasks than 2 x 2 sub columns without cramped and unaesthetic scribbling in the top margin, so going over 20 work or life tasks is a second, major visual speed bump. Soon after that you run into a third speed bump, when there just isn’t any more physical room on the card, no matter how small you write – the ultimate check against task hubris.
+
+Another front-of-the card finesse that I’ve evolved is often I’ll write down timeboxes of effort rather than complete tasks. So instead of, say, “release report,” as a todo, I’ll write “release report [14]” , “release report” with the number 14 in a little box after it. So literally a time box. The number is the number of minutes I will devote to this task or prompt, as I discussed in my Timebox Lord podcast episode. Seeing that all I’ve committed to is 14 minutes and that’s all I have to do to cross it off makes me less likely to procrastinate and put off starting. It’s a very helpful technique for tasks I’m dreading, or murky tasks that I’m not sure how to even approach. Which it turns out, is a substantial portion of the tasks in my life.
+
+Sometimes, if I know a task will take much longer, I will add additional timeboxes on the same row, diagonally slashing each box through as it gets done, and crossing off the whole row when all the boxes are slashed through. In general, I try not to have a single taskrow represent over an hour, so four timeboxes is my max.
+
+Timebox Lord and personal punch cards are a powerful combination. I’ve heard from people who’ve told me that they couldn’t really get either system to click until they combined them.
+
+Daily stage 3 · Review
+
+At the end of the day, and I have to admit that sometimes I don’t manage to do this and push review to the beginning of the next day, when I’m initializing the next card, I do a final pass over my card, making sure everything is crossed off and filled in that should be. Then, if I crossed off all the tasks on the front of my card, I reward myself by drawing a little star on the top of the card. This is irrationally motivating. I love those little stars.
+
+What if I haven’t accomplished all my tasks, every task I committed to accomplish that day on the front of the card?
+
+Well, if they’re still worth doing, I can copy them over to my next day's card. During the initialization phase tomorrow, I’ll add any undone task that I wrote on my card from the day before IF I still actually think it’s worth doing and think I can actually get done. I’ll add an exclamation point behind it both for emphasis, to indicate that I should really do this, and so I can quickly see how many tasks are spillover tasks in a given day. If there are too many, it’s a sign that I haven’t been planning well. If a task spills over several days, I add an extra exclamation point for each day. That gets embarrassing fast. It’s increasingly powerful motivation to finally put them to bed.
+
+When I first came up with personal punch cards, I was a bit of a hardass about each day being my one chance to do all the tasks I had committed to on the front of the card and earn that star. The tough love approach to learning how to budget better. And maybe that is the best approach starting out. But I’ve since lightened up a bit about this. For the past many years, I’ve allowed myself to retroactively cross off tasks from a previous day and earn that day's star. On the new day, as I mentioned, I’ll copy over the task with the exclamation point behind it. Then when I cross it off, I’ll shuffle through my previous cards in my wallet to find any preceding entries, draw a circle around the number to indicate that this was retroactively crossed off, and then cross it off there too. I still try to do all tasks day-of, but it’s not unusual for some to straggle a few days. I keep all cards in my wallet for a full week anyway, even if they are starred out, because of the weekly Lifelog transfer stage I’ll tell you about in a moment. And I’ll allow myself to keep a card in my wallet for up to an additional calendar month if I still have hope (or desire) of crossing off any remaining tasks. If I give up on a task, I’ll circle the whole task and draw a little x with a circle around it on the top of the card to indicate its final status. These are rare. I often go months without having to x out a card. And I rarely have more than two or three stragglers in my wallet after a week. Keeping the wallet relatively unstuffed is a good, physical motivator. It’s another physical constraint against hubris.
+
+The weekly Lifelog transfer and card archive
+
+Once a week, on “Self-reflective” Saturdays, I block off a time before breakfast to update my Lifelog spreadsheet with selected metrics from the previous week's cards and box any completed cards in my card archive. It takes a good half hour.
+
+I’m going to touch on this part of the process very lightly because the lifelog is its own very involved system and will get its own separate revisit podcast episode soon. And you can practice personal punch cards analog alone, without any spreadsheet transfer step. But I find the combination of these systems very helpful and for me they’re closely intertwined.
+
+Basically my lifelog contains 3 tabs corresponding to the body soul and spirits sections of my card. Each row is a date, and each column is a metric. During this lifelog transfer session I go through each card, one at a time, and transfer the information from that card to the corresponding place in the spreadsheet. Then I mark the top of the card with an LL for Lifelog to indicate that it was transferred.
+
+Not every metric is transferred, some metrics are card-only, like flogging entries, because it’s just too much work and the details of what I had for breakfast are just not that interesting. And there are other things in the lifelog that are not on the card at all that I get from other sources, like fitbit data from google health that gets slurped in via their API.
+
+It’s labor intensive, this Lifelog transfer step, and you might wonder, why bother with the cards at all if they’re just going into a spreadsheet? Why not just work with the spreadsheet to begin with, and track everything there directly?
+
+Well, there are the numerous advantages to the physical card that I mentioned earlier. But the transfer process is also worth something in itself, the time and attention being invested. If some magic genie (or magic AI) just tracked all this stuff for me, without me really being involved at all, I would lose the benefit of confronting the reality I was measuring. It has to take time and some effort because I need time and effort to digest it. It’s not just about having gotten it into the spreadsheet database as quickly as possible. The transfer is a reflective process as much as a practical one.
+
+What the spreadsheet buys me, beyond this wonderful time consuming transfer process, is the ability to see my progress or lack thereof over time. My lifelog aggregates by month and year and there’s a lot of red and green “conditional formatting” to make it clear if things are moving in the right direction. This color coding provides an additional level of motivation I call “greenishness.” I don’t set arbitrary targets, but I’m always going for a little more green vs. red when compared with my own previous numbers.
+
+Finally, every complete card in my wallet, every card I have starred off or decided to give up on and retire without a star, gets boxed and archived. Any cards that are still “live” go back to my wallet for another week.
+
+As you can see I’ve got quite a few of these punch cards.
+
+I started making them in mid 2006, and I’ve rarely missed a day in over 20 years now. I think it’s at least a decade since I’ve missed even a single day.
+
+I learned early on that I got really bummed out if I missed a day. Whatever craziness was going on around me to make me feel tempted to skip the day's card, the chaos that resulted from skipping only made me feel that much worse. Especially in crazy times I’ve come to appreciate my punch cards and their emotionally stabilizing power.
+
+I file them chronologically, one or two years to a box. According to my back of the envelope calculations, I must have over 7000 personal punch cards in these boxes.
+
+I don’t go through my old boxes much. But it’s nice to know that one day maybe I could. Maybe in some not-too-distant sci-fi future I’ll be able to dump them all into some big AI R2D2 garbage can scanner that will analyze them and tell me what it all means.
+
+But for now, looking at them gives me a sense of accomplishment. It reminds me of how much I’ve already invested in this system and motivates me to keep going. It’s a little insane, maybe, but man is it me at this point. I can't look at this treasure trove of boxes and deny it.
+
+And that’s it — that’s personal punch cards as I practice them in November 2026. I hope you found something useful or interesting here — even if only a cautionary tale of what can happen to you if you get too obsessive about todo listing. I recognize that it’s a little much, but for me the alternative (chaos!) is much worse. And I’ve really come to enjoy the process. I imagine the system will keep evolving, and when it changes enough, I’ll do another episode. Maybe in another decade or two. In the meantime, thanks for watching (or listening, or reading – however you are experiencing this).

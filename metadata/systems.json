@@ -128,7 +128,7 @@
       "aliases": ["habit design", "habit tracking"],
       "keywords": ["habit formation", "building habits", "tweaks", "streaks", "habit tracker", "logging", "spreadsheets"],
       "systems": ["good-redundancy", "monthly-resolution", "habit-traffic-light", "mantrafication", "negative-tracking", "habitcal", "lifelog", "greenishness", "surgical-flogging"],
-      "episodes": [1, 9, 10, 11, 12, 13, 14, 16, 21, 30, 35, 36, 37, 47, 51, 55, 56, 70, 96, 101, 103]
+      "episodes": [1, 9, 10, 11, 12, 13, 14, 16, 21, 30, 35, 36, 37, 47, 51, 55, 56, 70, 96, 101, 103, 110]
     },
     {
       "label": "Interpersonal Relationships",
@@ -187,7 +187,7 @@
       "label": "Time management",
       "keywords": ["productivity", "tasks", "to-do", "todo", "scheduling"],
       "systems": ["timebox-lord", "personal-punch-cards", "scribal-filter", "chain-self-command", "aristocal", "proactive-procrastination"],
-      "episodes": [18, 19, 25, 32, 42, 43, 44, 53, 82, 88, 89, 104]
+      "episodes": [18, 19, 25, 32, 42, 43, 44, 53, 82, 88, 89, 104, 110]
     }
   ]
 }

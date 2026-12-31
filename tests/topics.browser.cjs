@@ -69,8 +69,9 @@ const base = process.argv[2] || 'http://127.0.0.1:8766';
     }
     await page.goto(base + '/?topic=habit+tracking');
     assert.equal(await page.locator('#topic').inputValue(),'habit management');
-    assert.equal(await page.locator('#topic option:checked').textContent(),'Habit management (21 episodes)');
-    assert.equal((await results()).length,21);
+    assert.equal(await page.locator('#topic option:checked').textContent(),'Habit management (22 episodes)');
+    assert.equal((await results()).length,22);
+    assert.ok((await results()).includes(110));
     await page.locator('#topic').selectOption('technology');
     assert.equal(await page.locator('#topic option:checked').textContent(),'Technology (9 episodes)');
     assert.deepEqual(await results(),[108,94,93,89,76,75,66,30,7]);
